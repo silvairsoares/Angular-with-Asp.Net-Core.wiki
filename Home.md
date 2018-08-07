@@ -1,3 +1,5 @@
+Answer to the following StackOverflow question:[Publishing an Angular 6 app with Asp.Net Core 2.1.1 on IIS](https://stackoverflow.com/questions/51635826/publishing-an-angular-6-app-with-asp-net-core-2-1-1-on-iis/51731516#51731516)
+
 I was able to solve it by following the following steps:
 
 1 - Create a new project in Visual Studio of the following type: **Visual C# > .NET Core> ASP.NET Core Web Application** click **OK**;
